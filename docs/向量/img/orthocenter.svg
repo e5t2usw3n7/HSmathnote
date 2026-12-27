@@ -1,47 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 240" width="310" height="240">
-  <style>
-    text { font-family: "Times New Roman", serif; font-size: 15px; font-style: italic; }
-    .lbl { font-size: 13px; font-style: italic; }
-    .tri { stroke: #333; stroke-width: 1.6; fill: none; }
-    .alt { stroke: #0070c0; stroke-width: 1.2; fill: none; stroke-dasharray: 6,3; }
-    .dot { fill: #333; }
-    .hdot { fill: #c00; }
-    .fdot { fill: #666; }
-    .sq { stroke: #999; stroke-width: 0.8; fill: none; }
-  </style>
-
-  <!-- Triangle ABC: A(150,30) B(270,200) C(40,200) -->
-  <polygon points="150,30 270,200 40,200" class="tri"/>
-  <circle cx="150" cy="30" r="3" class="dot"/>
-  <text x="146" y="20" class="lbl">A</text>
-  <circle cx="270" cy="200" r="3" class="dot"/>
-  <text x="276" y="200" class="lbl">B</text>
-  <circle cx="40" cy="200" r="3" class="dot"/>
-  <text x="22" y="200" class="lbl">C</text>
-
-  <!-- Altitude lines (extended) -->
-  <!-- AD: (150,20)->(150,210) -->
-  <line x1="150" y1="20" x2="150" y2="210" class="alt"/>
-  <!-- BE: (278.4,205.4)->(99.5,89.7) -->
-  <line x1="278" y1="205" x2="100" y2="90" class="alt"/>
-  <!-- CF: (31.8,205.8)->(201.7,85.9) -->
-  <line x1="32" y1="206" x2="202" y2="86" class="alt"/>
-
-  <!-- Feet of altitudes -->
-  <!-- D(150,200) -->
-  <circle cx="150" cy="200" r="2.5" class="fdot"/>
-  <text x="155" y="215" class="lbl">D</text>
-  <!-- E(107.88,95.10) -->
-  <circle cx="108" cy="95" r="2.5" class="fdot"/>
-  <text x="88" y="92" class="lbl">E</text>
-  <!-- F(193.51,91.64) -->
-  <circle cx="194" cy="92" r="2.5" class="fdot"/>
-  <text x="202" y="89" class="lbl">F</text>
-
-  <!-- Orthocenter H(150,122.35) -->
-  <circle cx="150" cy="122" r="4.5" class="hdot"/>
-  <text x="158" y="119" fill="#c00" font-weight="bold" font-size="14">H</text>
-
-  <!-- Right angle mark at D -->
-  <polyline points="144,196 150,200 144,204" class="sq"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 240" width="340" height="240">
+  <defs>
+  </defs>
+  <rect x="0.75" y="0.75" width="338.5" height="238.5" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+  <polygon points="132.00,36.00 44.00,198.00 296.00,198.00" fill="#2563eb" fill-opacity="0.04" stroke="none"/>
+  <line x1="132.00" y1="36.00" x2="44.00" y2="198.00" stroke="#1f2937" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="44.00" y1="198.00" x2="296.00" y2="198.00" stroke="#1f2937" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="296.00" y1="198.00" x2="132.00" y2="36.00" stroke="#1f2937" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="132.00" y1="36.00" x2="132.00" y2="198.00" stroke="#2563eb" stroke-width="1.35" stroke-dasharray="6,3.5"/>
+  <line x1="44.00" y1="198.00" x2="168.45" y2="72.01" stroke="#2563eb" stroke-width="1.35" stroke-dasharray="6,3.5"/>
+  <line x1="296.00" y1="198.00" x2="101.42" y2="92.30" stroke="#2563eb" stroke-width="1.35" stroke-dasharray="6,3.5"/>
+  <polyline points="132.00,189.00 141.00,189.00 141.00,198.00" fill="none" stroke="#475569" stroke-width="1.15" stroke-linejoin="round"/>
+  <polyline points="162.13,78.41 168.53,84.74 174.86,78.33" fill="none" stroke="#475569" stroke-width="1.15" stroke-linejoin="round"/>
+  <polyline points="109.33,96.60 105.03,104.51 97.12,100.21" fill="none" stroke="#475569" stroke-width="1.15" stroke-linejoin="round"/>
+  <circle cx="132.00" cy="198.00" r="2.8" fill="#475569"/>
+  <text x="132.00" y="218.00" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="15" fill="#334155">D</text>
+  <circle cx="168.45" cy="72.01" r="2.8" fill="#475569"/>
+  <text x="183.45" y="68.01" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="15" fill="#334155">E</text>
+  <circle cx="101.42" cy="92.30" r="2.8" fill="#475569"/>
+  <text x="86.42" y="88.30" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="15" fill="#334155">F</text>
+  <circle cx="132.00" cy="36.00" r="3.3" fill="#1f2937"/>
+  <text x="132.00" y="25.00" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="16" fill="#1f2937">A</text>
+  <circle cx="44.00" cy="198.00" r="3.3" fill="#1f2937"/>
+  <text x="29.00" y="204.00" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="16" fill="#1f2937">B</text>
+  <circle cx="296.00" cy="198.00" r="3.3" fill="#1f2937"/>
+  <text x="311.00" y="204.00" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="16" fill="#1f2937">C</text>
+  <circle cx="132.00" cy="108.91" r="4.6" fill="#dc2626" stroke="#ffffff" stroke-width="1.4"/>
+  <text x="148.00" y="98.91" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="16" font-weight="bold" fill="#dc2626">H</text>
 </svg>

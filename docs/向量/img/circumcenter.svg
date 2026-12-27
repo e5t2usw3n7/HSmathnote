@@ -1,52 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 260" width="310" height="260">
-  <style>
-    text { font-family: "Times New Roman", serif; font-size: 15px; font-style: italic; }
-    .lbl { font-size: 13px; font-style: italic; }
-    .tri { stroke: #333; stroke-width: 1.6; fill: none; }
-    .bis { stroke: #0070c0; stroke-width: 1.2; fill: none; stroke-dasharray: 6,3; }
-    .circ { stroke: #999; stroke-width: 1; fill: none; stroke-dasharray: 3,2; }
-    .dot { fill: #333; }
-    .odot { fill: #00c; }
-    .mdot { fill: #666; }
-    .sq { stroke: #999; stroke-width: 0.8; fill: none; }
-  </style>
-
-  <!-- Circumcircle: O(155,153.82), R=123.9 -->
-  <circle cx="155" cy="154" r="124" class="circ"/>
-
-  <!-- Triangle ABC: A(150,30) B(270,200) C(40,200) -->
-  <polygon points="150,30 270,200 40,200" class="tri"/>
-  <circle cx="150" cy="30" r="3" class="dot"/>
-  <text x="146" y="20" class="lbl">A</text>
-  <circle cx="270" cy="200" r="3" class="dot"/>
-  <text x="276" y="200" class="lbl">B</text>
-  <circle cx="40" cy="200" r="3" class="dot"/>
-  <text x="22" y="200" class="lbl">C</text>
-
-  <!-- Perpendicular bisectors (extended) -->
-  <!-- bis AB: through (210,115), dir(-170,120) -> (302,49) to (118,181) -->
-  <line x1="302" y1="49" x2="118" y2="181" class="bis"/>
-  <!-- bis AC: through (95,115), dir(170,110) -> (8,69) to (155,154) -->
-  <line x1="8" y1="69" x2="155" y2="154" class="bis"/>
-  <!-- bis BC: vertical x=155, from (155,88) to (155,200) -->
-  <line x1="155" y1="88" x2="155" y2="200" class="bis"/>
-
-  <!-- Midpoints -->
-  <!-- M1 mid AB = (210, 115) -->
-  <circle cx="210" cy="115" r="2.5" class="mdot"/>
-  <text x="217" y="112" class="lbl">M<tspan font-size="10" dy="2">1</tspan></text>
-  <!-- M2 mid AC = (95, 115) -->
-  <circle cx="95" cy="115" r="2.5" class="mdot"/>
-  <text x="75" y="112" class="lbl">M<tspan font-size="10" dy="2">2</tspan></text>
-  <!-- M3 mid BC = (155, 200) -->
-  <circle cx="155" cy="200" r="2.5" class="mdot"/>
-  <text x="161" y="214" class="lbl">M<tspan font-size="10" dy="2">3</tspan></text>
-
-  <!-- Right angle marks at midpoints -->
-  <polyline points="206,111 210,115 214,111" class="sq"/>
-  <polyline points="91,111 95,115 99,111" class="sq"/>
-
-  <!-- Circumcenter O(155, 153.82) -->
-  <circle cx="155" cy="154" r="4.5" class="odot"/>
-  <text x="163" y="151" fill="#00c" font-weight="bold" font-size="14">O</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260" width="340" height="260">
+  <defs>
+  </defs>
+  <rect x="0.75" y="0.75" width="338.5" height="258.5" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+  <circle cx="170.00" cy="130.00" r="108.00" fill="#2563eb" fill-opacity="0.035" stroke="#64748b" stroke-width="1.25" stroke-dasharray="5,3.5"/>
+  <line x1="146.40" y1="24.61" x2="68.86" y2="167.89" stroke="#1f2937" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="68.86" y1="167.89" x2="271.14" y2="167.89" stroke="#1f2937" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="271.14" y1="167.89" x2="146.40" y2="24.61" stroke="#1f2937" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="170.00" y1="130.00" x2="146.40" y2="24.61" stroke="#94a3b8" stroke-width="1.05" stroke-dasharray="3,3"/>
+  <line x1="170.00" y1="130.00" x2="68.86" y2="167.89" stroke="#94a3b8" stroke-width="1.05" stroke-dasharray="3,3"/>
+  <line x1="170.00" y1="130.00" x2="271.14" y2="167.89" stroke="#94a3b8" stroke-width="1.05" stroke-dasharray="3,3"/>
+  <line x1="170.00" y1="167.89" x2="170.00" y2="130.00" stroke="#2563eb" stroke-width="1.35" stroke-dasharray="5,3"/>
+  <line x1="208.77" y1="96.25" x2="170.00" y2="130.00" stroke="#2563eb" stroke-width="1.35" stroke-dasharray="5,3"/>
+  <line x1="107.63" y1="96.25" x2="170.00" y2="130.00" stroke="#2563eb" stroke-width="1.35" stroke-dasharray="5,3"/>
+  <polyline points="170.00,159.89 178.00,159.89 178.00,167.89" fill="none" stroke="#475569" stroke-width="1.1" stroke-linejoin="round"/>
+  <polyline points="202.74,101.50 207.99,107.53 214.02,102.28" fill="none" stroke="#475569" stroke-width="1.1" stroke-linejoin="round"/>
+  <polyline points="114.67,100.06 110.86,107.09 103.82,103.28" fill="none" stroke="#475569" stroke-width="1.1" stroke-linejoin="round"/>
+  <circle cx="170.00" cy="167.89" r="2.6" fill="#475569"/>
+  <text x="170.00" y="184.89" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="13.5" fill="#334155">M<tspan dy="2.5" font-size="10" font-style="normal">1</tspan></text>
+  <circle cx="208.77" cy="96.25" r="2.6" fill="#475569"/>
+  <text x="220.84" y="89.74" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="13.5" fill="#334155">M<tspan dy="2.5" font-size="10" font-style="normal">2</tspan></text>
+  <circle cx="107.63" cy="96.25" r="2.6" fill="#475569"/>
+  <text x="93.56" y="92.63" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="13.5" fill="#334155">M<tspan dy="2.5" font-size="10" font-style="normal">3</tspan></text>
+  <circle cx="146.40" cy="24.61" r="3.3" fill="#1f2937"/>
+  <text x="143.56" y="15.92" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="16" fill="#1f2937">A</text>
+  <circle cx="68.86" cy="167.89" r="3.3" fill="#1f2937"/>
+  <text x="55.75" y="177.80" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="16" fill="#1f2937">B</text>
+  <circle cx="271.14" cy="167.89" r="3.3" fill="#1f2937"/>
+  <text x="284.25" y="177.80" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="16" fill="#1f2937">C</text>
+  <circle cx="170.00" cy="130.00" r="4.6" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.4"/>
+  <text x="176.00" y="112.00" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="16" font-weight="bold" fill="#1d4ed8">O</text>
 </svg>
