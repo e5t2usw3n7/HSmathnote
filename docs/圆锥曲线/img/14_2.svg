@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="400" height="340">
+  <defs>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Background card -->
+  <rect x="0.75" y="0.75" width="398.5" height="338.5" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+
+  <!-- Circle with diameter AB, center Q, radius PQ -->
+  <circle cx="197.00" cy="170.00" r="125.00" fill="#2563eb" fill-opacity="0.05" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="6,3.5"/>
+
+  <!-- Coordinate axes -->
+  <line x1="28.00" y1="230.00" x2="368.00" y2="230.00" stroke="#475569" stroke-width="1.2" marker-end="url(#arrow2)"/>
+  <line x1="112.00" y1="318.00" x2="112.00" y2="26.00" stroke="#475569" stroke-width="1.2" marker-end="url(#arrow2)"/>
+  <text x="371.20" y="235.00" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="14" fill="#334155">x</text>
+  <text x="119.00" y="32.00" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="14" fill="#334155">y</text>
+  <text x="100.00" y="244.00" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="13" fill="#475569">O</text>
+
+  <!-- Directrix l -->
+  <line x1="72.00" y1="316.00" x2="72.00" y2="30.00" stroke="#64748b" stroke-width="1.6" stroke-dasharray="6,3.5"/>
+  <text x="57.00" y="304.00" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="14" fill="#475569">l</text>
+
+  <!-- Parabola -->
+  <path d="M 156.10,314.00 Q 15.40,180.00 323.60,46.00" fill="none" stroke="#1f2937" stroke-width="2.1" stroke-linecap="round"/>
+
+  <!-- Tangent at R (parallel to AB) -->
+  <line x1="92.50" y1="226.00" x2="188.50" y2="98.00" stroke="#059669" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+  <!-- Focal chord AB -->
+  <line x1="272.00" y1="70.00" x2="122.00" y2="270.00" stroke="#2563eb" stroke-width="2.0" stroke-linecap="round"/>
+
+  <!-- PF (perpendicular to AB) and RF (median = PR = RQ) -->
+  <line x1="72.00" y1="170.00" x2="152.00" y2="230.00" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="134.50" y1="170.00" x2="152.00" y2="230.00" stroke="#dc2626" stroke-width="1.6"/>
+
+  <!-- PQ -->
+  <line x1="72.00" y1="170.00" x2="197.00" y2="170.00" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round"/>
+
+  <!-- Right angles -->
+  <path d="M 79.50,170.00 L 79.50,162.50 L 72.00,162.50" fill="none" stroke="#dc2626" stroke-width="1.1"/>
+  <path d="M 157.28,222.96 L 150.24,217.68 L 144.96,224.72" fill="none" stroke="#7c3aed" stroke-width="1.1"/>
+
+  <!-- Points -->
+  <circle cx="272.00" cy="70.00" r="3.4" fill="#2563eb"/>
+  <text x="268.00" y="60.00" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="15" fill="#1e40af">A</text>
+
+  <circle cx="122.00" cy="270.00" r="3.4" fill="#2563eb"/>
+  <text x="130.00" y="284.00" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="15" fill="#1e40af">B</text>
+
+  <circle cx="152.00" cy="230.00" r="3.5" fill="#1f2937"/>
+  <text x="159.00" y="245.00" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="14" fill="#1f2937">F</text>
+
+  <circle cx="72.00" cy="170.00" r="3.6" fill="#dc2626"/>
+  <text x="57.00" y="175.00" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#dc2626">P</text>
+
+  <circle cx="197.00" cy="170.00" r="3.6" fill="#dc2626"/>
+  <text x="206.00" y="175.00" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#dc2626">Q</text>
+
+  <circle cx="134.50" cy="170.00" r="4.2" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+  <text x="124.50" y="161.00" font-family="Times New Roman, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#dc2626">R</text>
+</svg>
